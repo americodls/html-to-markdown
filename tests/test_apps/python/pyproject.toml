@@ -17,7 +17,7 @@ classifiers = [
 ]
 dependencies = [
   "html-to-markdown>=2.19.3",
-  "pytest>=8",
+  "pytest>=9.0.3",
   "pytest-cov>=4.1",
 ]
 
