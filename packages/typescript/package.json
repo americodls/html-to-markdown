@@ -62,7 +62,7 @@
 		"@types/node": "^25.0.8",
 		"@vitest/coverage-v8": "^4.0.17",
 		"typescript": "^5.9.3",
-		"vitest": "^4.0.17"
+		"vitest": "^4.1.0"
 	},
 	"engines": {
 		"node": ">=18"
